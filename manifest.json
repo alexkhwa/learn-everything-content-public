@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "kind": "manifest",
+  "name": "Learn Everything: shared daily edition",
+  "updatedAt": "2026-12-01T00:00:00Z",
+  "latest": "2026-11-30",
+  "topics": "topics.json",
+  "days": [
+    {
+      "date": "2026-11-30",
+      "worldToday": "days/2026-11-30/world-today.json",
+      "dailyLearn": "days/2026-11-30/daily-learn.json",
+      "topicId": "plate-tectonics",
+      "sample": true
+    }
+  ]
+}
