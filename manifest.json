@@ -13,5 +13,6 @@
       "topicId": "plate-tectonics",
       "sample": true
     }
-  ]
+  ],
+  "bites": "bites.json"
 }
